@@ -3,7 +3,7 @@
 A curated index of GitHub projects that give AI agents reliable, programmatic ways to edit, transform, and manipulate images — skills, CLIs, MCP servers, and SDKs.
 
 **Last Updated:** 2026-04-26
-**Entries:** 18
+**Entries:** 19
 
 ---
 
@@ -117,6 +117,14 @@ AI-powered image generation using Google Gemini, integrated with Claude Code via
 ![Stars](https://img.shields.io/github/stars/guinacio/claude-image-gen?style=flat) ![Last commit](https://img.shields.io/github/last-commit/guinacio/claude-image-gen?style=flat) ![Language](https://img.shields.io/github/languages/top/guinacio/claude-image-gen?style=flat)
 
 ⭐ 33 · Last updated: 2026-03-15 · [guinacio/claude-image-gen](https://github.com/guinacio/claude-image-gen)
+
+### Claude-Image-Production-Plugin
+
+Claude Code plugin for image processing, photo editing, batch image operations, and visual media management.
+
+![Stars](https://img.shields.io/github/stars/danielrosehill/Claude-Image-Production-Plugin?style=flat) ![Last commit](https://img.shields.io/github/last-commit/danielrosehill/Claude-Image-Production-Plugin?style=flat) ![Language](https://img.shields.io/github/languages/top/danielrosehill/Claude-Image-Production-Plugin?style=flat)
+
+⭐ 1 · Last updated: 2026-04-23 · [danielrosehill/Claude-Image-Production-Plugin](https://github.com/danielrosehill/Claude-Image-Production-Plugin)
 
 ### claude-skills
 

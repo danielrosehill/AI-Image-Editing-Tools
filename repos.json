@@ -186,6 +186,20 @@
       "vision-ai"
     ]
   },
+  "danielrosehill/Claude-Image-Production-Plugin": {
+    "added_at": "2026-04-26",
+    "archived": false,
+    "categories": [
+      "Skills"
+    ],
+    "description": "Claude Code plugin for image processing, photo editing, batch image operations, and visual media management.",
+    "full_name": "danielrosehill/Claude-Image-Production-Plugin",
+    "html_url": "https://github.com/danielrosehill/Claude-Image-Production-Plugin",
+    "language": null,
+    "pushed_at": "2026-04-23T10:01:55Z",
+    "stargazers_count": 1,
+    "topics": []
+  },
   "guinacio/claude-image-gen": {
     "added_at": "2026-04-26",
     "archived": false,
