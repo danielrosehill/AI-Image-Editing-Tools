@@ -1,0 +1,174 @@
+{
+  "AgriciDaniel/banana-claude": {
+    "added_at": "2026-04-26",
+    "archived": false,
+    "categories": [
+      "Skills"
+    ],
+    "description": "AI image generation skill for Claude Code -- Creative Director powered by Gemini",
+    "full_name": "AgriciDaniel/banana-claude",
+    "html_url": "https://github.com/AgriciDaniel/banana-claude",
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-04-13T22:21:27Z",
+    "stargazers_count": 361,
+    "topics": [
+      "ai",
+      "ai-content",
+      "claude-code",
+      "claude-code-skill",
+      "content-creation",
+      "open-source"
+    ]
+  },
+  "ImageMagick/ImageMagick": {
+    "added_at": "2026-04-26",
+    "archived": false,
+    "categories": [
+      "CLIs"
+    ],
+    "description": "ImageMagick is a free, open-source software suite for creating, editing, converting, and displaying images. It supports 200+ formats and offers powerful command-line tools and APIs for automation, scripting, and integration across platforms.",
+    "full_name": "ImageMagick/ImageMagick",
+    "html_url": "https://github.com/ImageMagick/ImageMagick",
+    "language": "C",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-04-26T16:38:31Z",
+    "stargazers_count": 16267,
+    "topics": [
+      "command-line-image-tool",
+      "digital-image-editing",
+      "image-conversion",
+      "image-manipulation",
+      "image-processing",
+      "imagemagick",
+      "mastering-digital-image-alchemy",
+      "open-source-software"
+    ]
+  },
+  "SamurAIGPT/Generative-Media-Skills": {
+    "added_at": "2026-04-26",
+    "archived": false,
+    "categories": [
+      "Skills"
+    ],
+    "description": "Multi-modal Generative Media Skills for AI Agents (Claude Code, Cursor, Gemini CLI). High-quality image, video, and audio generation powered by muapi.ai.",
+    "full_name": "SamurAIGPT/Generative-Media-Skills",
+    "html_url": "https://github.com/SamurAIGPT/Generative-Media-Skills",
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-04-26T02:14:52Z",
+    "stargazers_count": 3107,
+    "topics": [
+      "agent-tools",
+      "ai-agents",
+      "ai-art",
+      "ai-music",
+      "ai-video",
+      "claude-code",
+      "flux",
+      "generative-ai",
+      "image-generation",
+      "kling",
+      "mcp",
+      "midjourney",
+      "muapi",
+      "multimodal-ai",
+      "skills",
+      "suno",
+      "text-to-audio",
+      "text-to-image",
+      "text-to-video",
+      "video-generation"
+    ]
+  },
+  "kingbootoshi/nano-banana-2-skill": {
+    "added_at": "2026-04-26",
+    "archived": false,
+    "categories": [
+      "Skills"
+    ],
+    "description": "AI image generation CLI powered by Gemini 3 Pro. Green screen transparency, reference images, style transfer. Also a Claude Code plugin.",
+    "full_name": "kingbootoshi/nano-banana-2-skill",
+    "html_url": "https://github.com/kingbootoshi/nano-banana-2-skill",
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-04-02T02:01:00Z",
+    "stargazers_count": 360,
+    "topics": []
+  },
+  "kkoppenhaver/cc-nano-banana": {
+    "added_at": "2026-04-26",
+    "archived": false,
+    "categories": [
+      "Skills"
+    ],
+    "description": "A Claude Code skill to generate images with Nano Banana",
+    "full_name": "kkoppenhaver/cc-nano-banana",
+    "html_url": "https://github.com/kkoppenhaver/cc-nano-banana",
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-02-19T01:51:25Z",
+    "stargazers_count": 286,
+    "topics": []
+  },
+  "pascalorg/skills": {
+    "added_at": "2026-04-26",
+    "archived": false,
+    "categories": [
+      "Skills"
+    ],
+    "description": "Agent skill to extract color palettes from images \u2014 screenshots, Figma exports, design mockups. Installable via npx skills add pascalorg/image-analysis",
+    "full_name": "pascalorg/skills",
+    "html_url": "https://github.com/pascalorg/skills",
+    "language": "Shell",
+    "license": null,
+    "pushed_at": "2026-04-03T15:20:13Z",
+    "stargazers_count": 66,
+    "topics": []
+  },
+  "pexoai/pexo-skills": {
+    "added_at": "2026-04-26",
+    "archived": false,
+    "categories": [
+      "Skills"
+    ],
+    "description": "A collection of open-source Agent Skills for content creation \u2014 images, audio, and video.",
+    "full_name": "pexoai/pexo-skills",
+    "html_url": "https://github.com/pexoai/pexo-skills",
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-04-09T11:58:46Z",
+    "stargazers_count": 731,
+    "topics": []
+  },
+  "vulca-org/vulca": {
+    "added_at": "2026-04-26",
+    "archived": false,
+    "categories": [
+      "MCPs"
+    ],
+    "description": "Agent-native image-editing SDK for Claude Code. 21 MCP tools + /decompose skill \u2014 semantic layer splits, L1\u2013L5 cultural scoring, region inpaint. Powered by ComfyUI, Gemini, or mock.",
+    "full_name": "vulca-org/vulca",
+    "html_url": "https://github.com/vulca-org/vulca",
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-04-26T13:41:14Z",
+    "stargazers_count": 7,
+    "topics": [
+      "agent-native",
+      "ai",
+      "anthropic",
+      "art",
+      "claude-code",
+      "claude-mcp",
+      "comfyui",
+      "cultural",
+      "evaluation",
+      "mcp",
+      "multi-agent",
+      "python",
+      "sdk",
+      "vlm"
+    ]
+  }
+}
