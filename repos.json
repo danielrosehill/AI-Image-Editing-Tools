@@ -1,4 +1,19 @@
 {
+  "AKCodez/higgsfield-claude-skills": {
+    "added_at": "2026-04-26",
+    "archived": false,
+    "categories": [
+      "Skills"
+    ],
+    "description": "19 Claude Code skills for Higgsfield AI \u2014 automate image generation, Seedance 2.0 video creation, and full UGC ad pipelines with Playwright browser automation",
+    "full_name": "AKCodez/higgsfield-claude-skills",
+    "html_url": "https://github.com/AKCodez/higgsfield-claude-skills",
+    "language": null,
+    "license": null,
+    "pushed_at": "2026-04-13T19:24:47Z",
+    "stargazers_count": 61,
+    "topics": []
+  },
   "AgriciDaniel/banana-claude": {
     "added_at": "2026-04-26",
     "archived": false,
@@ -19,6 +34,37 @@
       "claude-code-skill",
       "content-creation",
       "open-source"
+    ]
+  },
+  "Hainrixz/claude-banana": {
+    "added_at": "2026-04-26",
+    "archived": false,
+    "categories": [
+      "Skills"
+    ],
+    "description": "AI agent that turns your rough ideas into perfect image generation prompts. 7-component formula, 70+ creative techniques, 9 domain modes.",
+    "full_name": "Hainrixz/claude-banana",
+    "html_url": "https://github.com/Hainrixz/claude-banana",
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-03-25T06:19:12Z",
+    "stargazers_count": 56,
+    "topics": [
+      "ai-agent",
+      "ai-art",
+      "ai-image-generation",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "creative-ai",
+      "gemini",
+      "google-gemini",
+      "image-prompts",
+      "nano-banana",
+      "prompt-engineering",
+      "prompt-optimization",
+      "prompt-templates",
+      "text-to-image"
     ]
   },
   "ImageMagick/ImageMagick": {
@@ -81,6 +127,87 @@
       "video-generation"
     ]
   },
+  "ShinChven/nano-banana-skills": {
+    "added_at": "2026-04-26",
+    "archived": false,
+    "categories": [
+      "Skills"
+    ],
+    "description": "Nano Banana Pro Skills",
+    "full_name": "ShinChven/nano-banana-skills",
+    "html_url": "https://github.com/ShinChven/nano-banana-skills",
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-02-26T02:48:45Z",
+    "stargazers_count": 58,
+    "topics": [
+      "image-generation",
+      "nano-banana-pro"
+    ]
+  },
+  "SureScaleAI/openai-gpt-image-mcp": {
+    "added_at": "2026-04-26",
+    "archived": false,
+    "categories": [
+      "MCPs"
+    ],
+    "description": "A Model Context Protocol (MCP) tool server for OpenAI's GPT-4o/gpt-image-1 image generation and editing APIs.",
+    "full_name": "SureScaleAI/openai-gpt-image-mcp",
+    "html_url": "https://github.com/SureScaleAI/openai-gpt-image-mcp",
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2025-05-31T21:07:31Z",
+    "stargazers_count": 101,
+    "topics": []
+  },
+  "YCSE/nanobanana-mcp": {
+    "added_at": "2026-04-26",
+    "archived": false,
+    "categories": [
+      "MCPs"
+    ],
+    "description": "Gemini Vision & Image Generation MCP for Claude Desktop and Claude Code",
+    "full_name": "YCSE/nanobanana-mcp",
+    "html_url": "https://github.com/YCSE/nanobanana-mcp",
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-03-03T18:11:36Z",
+    "stargazers_count": 27,
+    "topics": [
+      "ai",
+      "claude",
+      "claude-desktop",
+      "gemini",
+      "google-ai",
+      "image-generation",
+      "mcp",
+      "model-context-protocol",
+      "multimodal",
+      "vision-ai"
+    ]
+  },
+  "guinacio/claude-image-gen": {
+    "added_at": "2026-04-26",
+    "archived": false,
+    "categories": [
+      "Skills"
+    ],
+    "description": "AI-powered image generation using Google Gemini, integrated with Claude Code via Skills or Claude.ai via MCP (Model Context Protocol).",
+    "full_name": "guinacio/claude-image-gen",
+    "html_url": "https://github.com/guinacio/claude-image-gen",
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-03-15T16:03:52Z",
+    "stargazers_count": 33,
+    "topics": [
+      "claude",
+      "claude-code",
+      "claude-extensions",
+      "claude-plugins",
+      "claude-skills",
+      "mcp-server"
+    ]
+  },
   "kingbootoshi/nano-banana-2-skill": {
     "added_at": "2026-04-26",
     "archived": false,
@@ -109,6 +236,21 @@
     "license": "MIT",
     "pushed_at": "2026-02-19T01:51:25Z",
     "stargazers_count": 286,
+    "topics": []
+  },
+  "muhammad-ahmed-ghani/nano-banana-skills": {
+    "added_at": "2026-04-26",
+    "archived": false,
+    "categories": [
+      "Skills"
+    ],
+    "description": "Nano Banana Pro/2 agent skills, local alternative for Lovart. Canva + Cursor. AI agent with ability to design, edit and generate images, posters, storyboards, etc.",
+    "full_name": "muhammad-ahmed-ghani/nano-banana-skills",
+    "html_url": "https://github.com/muhammad-ahmed-ghani/nano-banana-skills",
+    "language": null,
+    "license": null,
+    "pushed_at": "2026-03-25T22:53:20Z",
+    "stargazers_count": 1,
     "topics": []
   },
   "pascalorg/skills": {
@@ -140,6 +282,65 @@
     "pushed_at": "2026-04-09T11:58:46Z",
     "stargazers_count": 731,
     "topics": []
+  },
+  "ramon-webdevpro-nl/claude-skills": {
+    "added_at": "2026-04-26",
+    "archived": false,
+    "categories": [
+      "Skills"
+    ],
+    "description": "Claude Code skills for image processing with GIMP, Inkscape, ImageMagick, FFmpeg, ExifTool and more",
+    "full_name": "ramon-webdevpro-nl/claude-skills",
+    "html_url": "https://github.com/ramon-webdevpro-nl/claude-skills",
+    "language": null,
+    "license": null,
+    "pushed_at": "2026-04-21T16:57:11Z",
+    "stargazers_count": 0,
+    "topics": []
+  },
+  "spartanz51/imagegen-mcp": {
+    "added_at": "2026-04-26",
+    "archived": false,
+    "categories": [
+      "MCPs"
+    ],
+    "description": "MCP server for OpenAI Image Generation & Editing \u2014 text-to-image, image-to-image (with mask), no extra plugins.",
+    "full_name": "spartanz51/imagegen-mcp",
+    "html_url": "https://github.com/spartanz51/imagegen-mcp",
+    "language": "TypeScript",
+    "license": null,
+    "pushed_at": "2025-05-02T08:47:59Z",
+    "stargazers_count": 33,
+    "topics": [
+      "cursor",
+      "mcp",
+      "mcp-server",
+      "openai"
+    ]
+  },
+  "sunriseapps/imagesorcery-mcp": {
+    "added_at": "2026-04-26",
+    "archived": false,
+    "categories": [
+      "MCPs"
+    ],
+    "description": "An MCP server providing tools for image processing operations",
+    "full_name": "sunriseapps/imagesorcery-mcp",
+    "html_url": "https://github.com/sunriseapps/imagesorcery-mcp",
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2025-09-23T21:24:06Z",
+    "stargazers_count": 306,
+    "topics": [
+      "computer-vision",
+      "image-editing",
+      "image-manipulation",
+      "image-processing",
+      "mcp",
+      "mcp-server",
+      "ocr",
+      "opencv"
+    ]
   },
   "vulca-org/vulca": {
     "added_at": "2026-04-26",
